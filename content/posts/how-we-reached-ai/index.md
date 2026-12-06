@@ -2,7 +2,7 @@
 title: "How We Reached AI"
 slug: "how-we-reached-ai"
 date: 2026-12-01
-draft: true
+draft: false
 tags: ["AI Systems"]
 summary: "Three decades of information, technology and human behaviour — and why humanity remains the point."
 ---
