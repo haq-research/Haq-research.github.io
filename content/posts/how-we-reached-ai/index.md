@@ -91,7 +91,10 @@ The world became more connected, but attention and status became measurable too.
 
 The early Web gave us places to look. Search engines helped us navigate them. Eventually, “just Google it” became an everyday response to uncertainty.
 
-![Google Search in 1998 compared with the current homepage](assets/google-search-comparison.svg)
+| 1998 — A page finder | Current homepage — captured 7 December 2026 |
+|---|---|
+| ![Google Search in 1998](assets/google-search-bar.png) | ![Current Google Search homepage](assets/google-search-current.png) |
+| One query box, a small set of controls and a request to find relevant pages. | Text, voice, image and AI-assisted ways to express and refine intent. |
 
 *Figure 1.4 — From finding pages to interpreting intent. The 1998 interface offered a simple search box; the current homepage combines text with voice, image and AI-assisted search controls. The modern screenshot was captured on 7 December 2026, so the interface should be treated as a dated reference rather than a permanent design. [6]*
 
