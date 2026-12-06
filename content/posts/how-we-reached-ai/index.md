@@ -91,9 +91,9 @@ The world became more connected, but attention and status became measurable too.
 
 The early Web gave us places to look. Search engines helped us navigate them. Eventually, “just Google it” became an everyday response to uncertainty.
 
-![Historical search interface](assets/google-search-bar.png)
+![Google Search in 1998 compared with the current homepage](assets/google-search-comparison.svg)
 
-*Figure 1.4 — An early search interface. Search made the Web feel less like a collection of places and more like a question-answering system. [6]*
+*Figure 1.4 — From finding pages to interpreting intent. The 1998 interface offered a simple search box; the current homepage combines text with voice, image and AI-assisted search controls. The modern screenshot was captured on 7 December 2026, so the interface should be treated as a dated reference rather than a permanent design. [6]*
 
 ### From keywords to intent
 
@@ -376,7 +376,7 @@ AI can help with each of these tasks. It should not make those questions disappe
 3. ITU, [Historical ICT statistics](https://www.itu.int/en/itu-d/statistics/documents/facts/ictfactsfigures2015.pdf) and [current estimates](https://www.itu.int/en/ITU-D/Statistics/Pages/stat/default.aspx).
 4. Pew Research Center, [Social networking use](https://www.pewresearch.org/chart/social-networking-use-has-shot-up-in-past-decade/); DataReportal, [Digital 2025 global overview](https://datareportal.com/reports/digital-2025-global-overview-report).
 5. YouTube, [The billion views club](https://blog.youtube/creator-and-artist-stories/10-years-of-youtubes-billion-views-club-psy-gangnam-style/).
-6. [Archived Google homepage, 1998](https://web.archive.org/web/19981202230410/http://www.google.com/) and [historical screenshot reference](https://commons.wikimedia.org/wiki/File:Google_Main_Page_in_1998.png).
+6. [Archived Google homepage, 1998](https://web.archive.org/web/19981202230410/http://www.google.com/), [historical screenshot reference](https://commons.wikimedia.org/wiki/File:Google_Main_Page_in_1998.png) and [current Google homepage](https://www.google.com/), captured 7 December 2026.
 7. Google, [Search updates](https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/) and [AI/ML timeline](https://blog.google/innovation-and-ai/products/google-ai-ml-timeline/).
 8. Pew Research Center, [Search engine use in 2012](https://www.pewresearch.org/internet/2012/03/09/main-findings-11/); Google, [Search and brand discovery](https://blog.google/products/ads-commerce/google-search-ai-brand-discovery/).
 9. Google, [Year in Search 2020](https://blog.google/products-and-platforms/products/search/2020-year-in-search/), [India 2021](https://blog.google/intl/en-in/products/explore-communicate/of-resilience-determination-and-coming-back-stronger-year-in-search-2021/), [2024](https://blog.google/products-and-platforms/products/search/google-year-in-search-2024/) and [India 2025](https://blog.google/intl/en-in/products/explore-communicate/indias-year-in-search-2025-the-a-to-z-of-trending-searches/).

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 920" role="img" aria-labelledby="title desc">
+  <title id="title">Google Search in 1998 compared with the current homepage</title>
+  <desc id="desc">A side-by-side comparison of a simple 1998 Google search interface and the current Google homepage, which includes voice, image and AI search controls.</desc>
+  <rect width="1400" height="920" fill="#fff"/>
+  <text x="700" y="58" text-anchor="middle" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">From one search box to a multimodal interface</text>
+  <text x="700" y="94" text-anchor="middle" fill="#666" font-family="Arial, Helvetica, sans-serif" font-size="18">The way we ask for information has changed with the system around it.</text>
+
+  <rect x="60" y="135" width="620" height="620" fill="#fff" stroke="#cfcfcf" stroke-width="2"/>
+  <rect x="720" y="135" width="620" height="620" fill="#fff" stroke="#cfcfcf" stroke-width="2"/>
+
+  <text x="370" y="180" text-anchor="middle" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">1998</text>
+  <text x="370" y="212" text-anchor="middle" fill="#666" font-family="Arial, Helvetica, sans-serif" font-size="17">A page finder</text>
+  <image href="google-search-bar.png" x="90" y="245" width="560" height="327" preserveAspectRatio="xMidYMid meet"/>
+  <text x="370" y="635" text-anchor="middle" fill="#555" font-family="Arial, Helvetica, sans-serif" font-size="17">One query box, a small set of controls</text>
+  <text x="370" y="665" text-anchor="middle" fill="#555" font-family="Arial, Helvetica, sans-serif" font-size="17">and a request to find relevant pages.</text>
+
+  <text x="1030" y="180" text-anchor="middle" fill="#242424" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Current homepage</text>
+  <text x="1030" y="212" text-anchor="middle" fill="#666" font-family="Arial, Helvetica, sans-serif" font-size="17">Captured 7 December 2026</text>
+  <image href="google-search-current.png" x="750" y="245" width="560" height="327" preserveAspectRatio="xMidYMid meet"/>
+  <text x="1030" y="635" text-anchor="middle" fill="#555" font-family="Arial, Helvetica, sans-serif" font-size="17">Text, voice, image and AI-assisted</text>
+  <text x="1030" y="665" text-anchor="middle" fill="#555" font-family="Arial, Helvetica, sans-serif" font-size="17">ways to express and refine intent.</text>
+
+  <line x1="160" y1="820" x2="1240" y2="820" stroke="#2d7f86" stroke-width="4"/>
+  <text x="700" y="865" text-anchor="middle" fill="#245f64" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">Search moved from matching keywords to helping interpret intent.</text>
+</svg>
