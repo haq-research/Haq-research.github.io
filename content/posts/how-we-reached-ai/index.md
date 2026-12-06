@@ -306,9 +306,15 @@ The Web gave us more places to look, social media more voices, and search a way 
 
 These formats coexist. Faster consumption is not automatically shallower, but it can change the effort required to encounter another piece of content.
 
+![Average daily screen time](assets/screen-time.svg)
+
+*Figure 1.11 — Average daily screen-based activity rose from approximately 9 hours in 2012 to approximately 11 hours in 2019 among adults aged 16–64 across the international sample. The study combines self-reported use across devices and media; it is not a measure of phone-only use. [26]*
+
+> **Key takeaway:** Screens moved from being occasional tools to occupying a larger share of the day, creating more opportunities for information, entertainment and interruption.
+
 ![Screen switching observations](assets/attention.png)
 
-*Figure 1.11 — Reported time spent on a screen before switching fell from about 75 seconds in 2012 to about 47 seconds in later observations. The graph shows a change in observed switching behaviour, not a universal human attention span and not proof that one technology caused the change. [22]*
+*Figure 1.12 — Reported time spent on a screen before switching fell from about 75 seconds in 2012 to about 47 seconds in later observations. The graph shows a change in observed switching behaviour, not a universal human attention span and not proof that one technology caused the change. [22]*
 
 > **Key takeaway:** More available content also created more opportunities to switch before deciding what deserves attention.
 
@@ -390,3 +396,4 @@ AI can help with each of these tasks. It should not make those questions disappe
 23. Pew Research Center, [Search engine use and information overload](https://www.pewresearch.org/internet/2012/03/09/search-engine-use-2012/).
 24. DataReportal, [Digital 2025 global overview report](https://datareportal.com/reports/digital-2025-global-overview-report).
 25. ILO, [Generative AI and jobs: 2025 update](https://www.ilo.org/publications/generative-ai-and-jobs-2025-update).
+26. Harvey, Milton, Jones and Atkin, [International trends in screen-based behaviours from 2012 to 2019](https://pubmed.ncbi.nlm.nih.gov/34871663/), *Preventive Medicine* 154 (2022): 106909.
