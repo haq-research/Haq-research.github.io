@@ -2,7 +2,6 @@
 date: 2026-12-31
 slug: "ontology-knowledge-graphs"
 draft: true
-ShowToc: true
 title: "Your AI Agent Can Write SQL. But Does It Understand Your Business?"
 summary: "An order with five items, three sellers and four shipments shows how relationships, policies and business context change an AI agent’s answer."
 description: "An order with five items, three sellers and four shipments shows how relationships, policies and business context change an AI agent’s answer."
@@ -19,7 +18,7 @@ Would you trust the agent to say no?
 
 This is where I want to start the discussion about ontologies and knowledge graphs. How much can we solve by describing our data better? When do we need to describe the relationships between records, documents, rules and people as well?
 
-## 01. When correct SQL gives the wrong answer
+## When correct SQL gives the wrong answer
 
 > What was our total revenue?
 
@@ -101,7 +100,7 @@ For this question, I’m happy to stop here. Introducing an ontology would still
 
 We’ve settled the first question by agreeing on a measure. For the second, we know exactly what “dispatched” means. The trouble starts when we look up the order and find four packages.
 
-## 02. Why graphs when SQL already has joins?
+## Why graphs when SQL already has joins?
 
 Imagine placing a single order on a marketplace. The app gives you one order number. Over the next few days you receive four packages. One is delayed. One product arrives damaged.
 
@@ -276,7 +275,7 @@ A graph makes those paths convenient to express. SQL can follow them too, includ
 
 One more complication matters. If a line contains several units split across packages, the item ID might lead us to two shipments. We need a serial number, fulfilment record or another link tying the returned unit to its package. Neither representation can recover a fact we never captured.
 
-## 03. Connecting Systems Before Generative AI
+## Connecting Systems Before Generative AI
 
 ### What happens behind the order screen?
 
@@ -298,7 +297,7 @@ Now replace the tracking button with a text box. Arjun can ask something the scr
 
 ### Who has to know the joins?
 
-In Chapter 02, I had to know that Shipment Items sits between an order line and a shipment. Imagine every team building a tracking screen having to rediscover that detail. What if the service exposed a relationship called “shipments for this item” and took responsibility for resolving it?
+Remember how we tracked Arjun’s SSD back to Bengaluru? I had to know that Shipment Items sits between an order line and a shipment. Imagine every team building a tracking screen having to rediscover that detail. What if the service exposed a relationship called “shipments for this item” and took responsibility for resolving it?
 
 Developers faced versions of this question long before anyone put an AI assistant on the order screen. Three familiar interfaces illustrate different parts of the answer. All three can work with relational data underneath.
 
@@ -359,7 +358,7 @@ Look again at the three records. Which one says when the clock starts?
 
 None of them. That instruction lives in the return policy. We need to connect the words “from delivery” in the policy to the event for the package that contained the SSD. Someone made that choice when they wrote the original returns screen. How do we make it available to the next application that needs it?
 
-## 04. Teaching Machines What Data Means
+## Teaching Machines What Data Means
 
 ### From links between pages to relationships between things
 
@@ -435,7 +434,7 @@ Suppose our catalogue defines every external SSD as a storage device and every s
 
 Now change just the date of Arjun’s request. On 12 October, eight days have passed since delivery. On 16 October, twelve days have passed. The SSD belongs to exactly the same class on both dates.
 
-**Business-rule execution** is where that difference matters. Under our fictional ten-day exception for reported damage, the first request passes the time check and the second fails it. Even the first result leaves the photographs and inspection outstanding. We’ll look at the actual policy in Chapter 05.
+**Business-rule execution** is where that difference matters. Under our fictional ten-day exception for reported damage, the first request passes the time check and the second fails it. Even the first result leaves the photographs and inspection outstanding. We’ll come back to the wording of that policy in a moment.
 
 ### Query the connected facts
 
@@ -469,7 +468,7 @@ The result is **Digital Square, Bengaluru**. We have now asked the same question
 | Semantic inference | Lets us find the SSD when we ask for electronic products. |
 | Business rules | Apply the relevant return window to the delivery and request dates. |
 
-## 05. How Does an Enterprise Build Its Ontology?
+## How Does an Enterprise Build Its Ontology?
 
 Ask the warehouse team about an SSD and they’ll tell you when it left Bengaluru. Ask support and they’ll look up a return request. Ask finance and they’ll trace a payment. Ask an experienced operations lead and they might immediately ask whether the item was damaged on arrival.
 
@@ -591,7 +590,7 @@ For Arjun’s case, this lets us follow I05 to the correct policy while keeping 
 
 **Palantir Foundry Ontology.** Start with the record a support person has open. In the [Palantir Ontology](https://www.palantir.com/docs/foundry/ontologies/ontologies-overview), we can model object types, links and actions. I’d map I05 to an Order Item object and SH04 to a Shipment object. Following the [link between them](https://www.palantir.com/docs/foundry/object-link-types/link-types-overview) would expose the relevant delivery date. I’d model requesting a return and approving a refund as separate actions with different permissions.
 
-These are two ways to approach the same design exercise. One starts with the knowledge a team wants to share. The other starts with the object a person is working on and the actions available to them. Neither example assumes that the platform requires the RDF representation we used in Chapter 04.
+These are two ways to approach the same design exercise. One starts with the knowledge a team wants to share. The other starts with the object a person is working on and the actions available to them. Neither example assumes that the platform requires the RDF triples we used to describe Arjun’s order.
 
 ![Figure 5.6. Supply chain data, operational constraints and qualitative knowledge feed an ontology, model and optimisation workflow with human feedback.](images/5-6.svg)
 
@@ -601,7 +600,7 @@ The relevant distinction for architects is who owns each step. A model can inter
 
 We’ve now done the work of connecting an order line to a shipment, a policy and a decision. If we give an agent access to those connections, what changes in the answer Arjun receives?
 
-## 06. How Ontology Changes the Way AI Agents Work
+## How Ontology Changes the Way AI Agents Work
 
 Return to **12 October 2026**, before the refund was processed. Arjun contacts customer support.
 
@@ -626,7 +625,7 @@ Eleven days have passed since the order. Eight days have passed since delivery. 
 
 Let’s walk the same question through four designs.
 
-### 6.1 Text-to-SQL
+### Text-to-SQL
 
 ![Figure 6.1. An agent uses the database schema to generate SQL, validate it, execute it and summarise the result.](images/6-1.svg)
 
@@ -653,7 +652,7 @@ The result identifies the external SSD, Electronics, S02 and eight elapsed days.
 
 If the approved policy is already encoded in a database view or service, the system can use it directly. SQL may be sufficient.
 
-### 6.2 Text-to-SQL with document retrieval
+### Text-to-SQL with document retrieval
 
 ![Figure 6.2. The agent combines transaction queries with retrieval from indexed SharePoint and Veeva Vault documents.](images/6-2.svg)
 
@@ -661,7 +660,7 @@ The agent now searches for return policy text alongside the order details. A sea
 
 Both passages may be genuine. Ranking them by similarity doesn’t decide which one governs this particular order. If the first passage is all the model sees, an apparently well-supported answer can still deny an eligible request.
 
-### 6.3 Enriched metadata and business rules
+### Enriched metadata and business rules
 
 ![Figure 6.3. A semantic layer and metadata filters narrow the records and documents before a rule engine evaluates eligibility.](images/6-3.svg)
 
@@ -669,7 +668,7 @@ Add filters for the product category, damage reason, effective date, document ty
 
 For a business with a manageable set of stable exceptions, this can answer Arjun’s question correctly. It is the baseline I’d want to see before recommending a knowledge graph.
 
-### 6.4 Ontology-aware agent
+### Ontology-aware agent
 
 ![Figure 6.4. Intent resolution uses an enterprise knowledge graph and ontology to plan SQL, document and API calls before assembling evidence and evaluating rules.](images/6-4.svg)
 
@@ -710,9 +709,9 @@ The last two designs can give Arjun the same answer. I’d want to know whether 
 
 The supporting reference is **Electronics Return Policy POL-ELEC-021, version 2.1, DOC-8821 §4.2**. The seller agreement introduces no additional restriction in this example.
 
-The customer is eligible to request the return. Photographic evidence is pending. The refund has not been approved at this point. The completed history in Chapter 02 shows what eventually happened to R01.
+The customer is eligible to request the return. Photographic evidence is pending. The refund has not been approved at this point. Remember the successful refund we saw earlier for R01? That came later.
 
-### 6.5 How much context should we send to the model?
+### How much context should we send to the model?
 
 ![Figure 6.6. From 500 tables, 2,000 documents, 150 APIs and 300 metrics, the agent selects relevant tables, policies, tools and rules.](images/6-6.svg)
 
@@ -722,7 +721,7 @@ The agent needs a small part of the order, the relevant delivery event, the prod
 
 A relationship model can help select those inputs. Traversal can also expand into dozens of irrelevant neighbours. For this request, stop when the evidence needed for the decision is present, or identify the missing fact. Follow access permissions throughout. Whether the resulting prompt uses fewer tokens is an empirical question.
 
-### 6.6 What is happening with Bengaluru Warehouse?
+### What is happening with Bengaluru Warehouse?
 
 ![Figure 6.7. Persona, conversation history, enterprise ontology and permissions shape financial, operational, logistics and quality views.](images/6-7.svg)
 
@@ -746,3 +745,21 @@ At the beginning, three valid SQL queries produced three different totals. We re
 For Arjun’s return, we needed to identify the right item, the delivery event, the product category, the seller agreement and the policy exception. A well-designed metadata layer can encode that path. An ontology makes the roles and relationships explicit so other questions can reuse them.
 
 The architectural decision comes down to the work people keep repeating. If support, logistics and finance all spend time reconstructing the same connections, those connections deserve to be modelled and maintained. If one approved query already answers the question reliably, keep it simple.
+
+## References
+
+- [InfoQ — The introduction of Facebook’s Graph API](https://www.infoq.com/news/2010/04/facebook-graph-api/)
+- [Microsoft — Microsoft Graph general availability announcement](https://devblogs.microsoft.com/microsoft365dev/connect-2015-office-extensibility-news/)
+- [Microsoft Learn — Microsoft Graph overview](https://learn.microsoft.com/en-us/graph/overview)
+- [Facebook Engineering — GraphQL, a data query language](https://engineering.fb.com/2015/09/14/core-infra/graphql-a-data-query-language/)
+- [W3C — RDF and OWL recommendations announcement](https://www.w3.org/press-releases/2004/sws/)
+- [W3C — RDF 1.1 Concepts and Abstract Syntax](https://www.w3.org/TR/rdf11-concepts/)
+- [W3C — RDF Schema 1.1](https://www.w3.org/TR/rdf-schema/)
+- [W3C — OWL 2 Web Ontology Language Primer](https://www.w3.org/TR/owl2-primer/)
+- [W3C — SPARQL 1.1 Query Language](https://www.w3.org/TR/sparql11-query/)
+- [W3C — R2RML, the RDB to RDF Mapping Language](https://www.w3.org/TR/r2rml/)
+- [Databricks — Introducing Unity Ontology](https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai)
+- [Palantir Foundry — Ontologies overview](https://www.palantir.com/docs/foundry/ontologies/ontologies-overview)
+- [Palantir Foundry — Link types overview](https://www.palantir.com/docs/foundry/object-link-types/link-types-overview)
+- [NVIDIA — NVIDIA and Palantir on critical supply chains](https://nvidianews.nvidia.com/news/nvidia-and-palantir-bring-sovereign-intelligence-to-critical-supply-chains)
+- [NVIDIA — Supply chain optimisation with cuOpt](https://blogs.nvidia.com/blog/cuopt-ai-software-supply-chain/)
