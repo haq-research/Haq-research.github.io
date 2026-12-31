@@ -1,7 +1,7 @@
 ---
 date: 2026-12-31
 slug: "ontology-knowledge-graphs"
-draft: true
+draft: false
 title: "Your AI Agent Can Write SQL. But Does It Understand Your Business?"
 summary: "An order with five items, three sellers and four shipments shows how relationships, policies and business context change an AI agent’s answer."
 description: "An order with five items, three sellers and four shipments shows how relationships, policies and business context change an AI agent’s answer."
