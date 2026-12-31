@@ -1,4 +1,6 @@
 ---
+comment_id: scaling-matters
+discussion_prompt: "Which scaling decision would you make early, even with ten users?"
 title: "Why Scaling Matters — Even When You're Building for 10 Users"
 date: 2026-02-27
 tags: ["AI Systems", "Software Engineering", "System Design",]

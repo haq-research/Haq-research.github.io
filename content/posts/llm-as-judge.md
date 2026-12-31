@@ -1,4 +1,6 @@
 ---
+comment_id: llm-as-judge
+discussion_prompt: "Where have you seen an LLM judge disagree with human reviewers?"
 title: "LLM-as-a-Judge"
 date: 2026-02-27
 tags: ["AI Systems", "Software Engineering", "Enterprise AI", "Agentic AI"]

@@ -1,4 +1,6 @@
 ---
+comment_id: how-we-reached-ai
+discussion_prompt: "Which milestone changed how you think about AI?"
 title: "How We Reached AI"
 slug: "how-we-reached-ai"
 date: 2026-12-01

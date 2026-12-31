@@ -1,4 +1,6 @@
 ---
+comment_id: agentic-ai-production-failures-and-fixes
+discussion_prompt: "Which failure was hardest to reproduce once your agent reached production?"
 title: "Agentic AI Production Failures: Problems, Root Causes, and Fixes"
 date: 2026-08-16
 tags: ["AI Systems", "Agentic AI", "Software Engineering", "System Design"]

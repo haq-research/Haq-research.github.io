@@ -1,4 +1,6 @@
 ---
+comment_id: recursive-language-model
+discussion_prompt: "When would you split a long document into smaller reasoning tasks?"
 title: "Recursive Language Models"
 date: 2026-02-13
 tags: ["State Management", "Memory Management" ,"Prompt Engineering", "Paper Review"]

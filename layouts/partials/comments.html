@@ -1,0 +1,23 @@
+{{- $api := site.Params.commentsApi -}}
+{{- $key := site.Params.turnstileSiteKey -}}
+{{- if and (eq .Section "posts") .Params.comment_id $api $key -}}
+<section id="discussion" data-api="{{ $api }}" data-key="{{ $key }}" data-post="{{ .Params.comment_id }}" aria-labelledby="discussion-title">
+  <h2 id="discussion-title">Join the discussion</h2>
+  <p>{{ .Params.discussion_prompt | default "What would you add or ask about this article?" }}</p>
+  <form hidden>
+    <div class="reply-target" hidden><span></span> <button type="button">Cancel reply</button></div>
+    <input aria-label="Your name" name="displayName" placeholder="Your name" autocomplete="nickname" required maxlength="60">
+    <textarea aria-label="Comment" name="message" rows="4" placeholder="Share your experience or ask a question…" required maxlength="2000"></textarea>
+    <small>No account needed. Your name and comment will be public and may remain in Git history.</small>
+    <div class="challenge"></div>
+    <div class="discussion-row"><small class="counter">0 / 2000</small><button type="submit">Post comment</button></div>
+  </form>
+  <p role="status"></p>
+  <button class="retry" hidden>Try again</button>
+  <div class="discussion-row sorting" hidden><h3>Comments</h3><select aria-label="Sort discussions"><option value="-1">Newest first</option><option value="1">Oldest first</option></select></div>
+  <div class="threads"></div>
+  <noscript>Enable JavaScript to read and post comments.</noscript>
+</section>
+{{ $js := resources.Get "js/comments.js" | fingerprint }}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{- end -}}

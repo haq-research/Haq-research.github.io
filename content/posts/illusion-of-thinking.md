@@ -1,4 +1,6 @@
 ---
+comment_id: illusion-of-thinking
+discussion_prompt: "How do you test whether a model can generalise beyond familiar examples?"
 title: "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Model"
 date: 2026-01-30
 tags: ["Reasoning Model" ,"Evaluation", "Paper Review"]

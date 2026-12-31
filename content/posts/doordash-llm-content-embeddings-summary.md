@@ -1,4 +1,6 @@
 ---
+comment_id: doordash-llm-content-embeddings-summary
+discussion_prompt: "How would you measure whether better embeddings improved search for your users?"
 title: "DoorDash: Using LLMs to Build Content Embeddings for Search and Recommendations"
 date: 2026-08-09
 tags: ["AI Systems", "Search", "Recommendation Systems", "Embeddings"]

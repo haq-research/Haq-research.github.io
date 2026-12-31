@@ -1,4 +1,6 @@
 ---
+comment_id: evolution-of-ai-interaction-systems
+discussion_prompt: "Which change in chatbot design has made the biggest difference to your work?"
 title: "The Evolution of AI ChatBots"
 date: 2026-03-07
 tags: ["AI Systems", "LLM Architecture", "System Design", "Chatbots"]

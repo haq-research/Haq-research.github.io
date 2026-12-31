@@ -1,4 +1,6 @@
 ---
+comment_id: choosing-an-llm-blog-post
+discussion_prompt: "What factors influence your choice of model beyond benchmark scores?"
 title: "You're Not Picking a Model. You're Hiring One."
 slug: "youre-not-picking-a-model-youre-hiring-one"
 date: 2026-08-21

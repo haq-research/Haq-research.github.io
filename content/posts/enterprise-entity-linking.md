@@ -1,4 +1,6 @@
 ---
+comment_id: enterprise-entity-linking
+discussion_prompt: "How do you resolve two entities with nearly identical names?"
 title: "Enterprise Entity Linking: Lessons from JPMorgan's JEL System"
 date: 2026-03-08
 tags: ["NLP", "Entity Linking", "Knowledge Graphs" , "Enterprise AI", "Paper Review"]

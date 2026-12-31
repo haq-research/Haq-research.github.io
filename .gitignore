@@ -2,3 +2,7 @@
 ai_code/
 CLAUDE.md
 .DS_Store
+
+comments/.dev.vars*
+comments/.wrangler/
+comments/.env*

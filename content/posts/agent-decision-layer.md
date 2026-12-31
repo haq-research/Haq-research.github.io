@@ -1,4 +1,6 @@
 ---
+comment_id: agent-decision-layer
+discussion_prompt: "Where does decision-making happen in your agent architecture?"
 title: "Agents Don't Need More LLM Calls. They Need a Decision Layer."
 slug: "agents-dont-need-more-llm-calls-they-need-a-decision-layer"
 date: 2026-10-04

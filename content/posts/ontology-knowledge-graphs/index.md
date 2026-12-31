@@ -1,4 +1,6 @@
 ---
+comment_id: ontology-knowledge-graphs
+discussion_prompt: "How do you manage conflicting business definitions across domains?"
 date: 2026-12-31
 slug: "ontology-knowledge-graphs"
 draft: false

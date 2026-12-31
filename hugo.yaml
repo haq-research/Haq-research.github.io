@@ -5,6 +5,8 @@ theme: "PaperMod"
 
 # Default to dark mode
 params:
+  commentsApi: ""
+  turnstileSiteKey: ""
   defaultTheme: light
   disableThemeToggle: false
   ShowReadingTime: true

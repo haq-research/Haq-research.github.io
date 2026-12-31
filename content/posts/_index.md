@@ -1,4 +1,6 @@
 ---
+cascade:
+  comments: true
 title: "Blogs"
 layout: "list"
 aliases:
