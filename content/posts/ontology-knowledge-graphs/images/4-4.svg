@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="295" viewBox="0 0 960 295"><defs>
+<marker id="a0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92a3a7"/></marker>
+<marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#08695e"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/><g font-family="Helvetica Neue,Arial,sans-serif">
+<path d="M154 45H388" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M144 94C144 199 640 199 640 94" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M144 94C144 300 880 300 880 94" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M410 45H628" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M650 45H868" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<text x="272.0" y="32" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">instance of</text>
+<text x="397" y="177" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">inferred</text>
+<text x="515" y="254" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">inferred</text>
+<text x="520.0" y="32" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">subclass of</text>
+<text x="760.0" y="32" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">subclass of</text>
+<circle cx="144" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="144" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Bengaluru warehouse</text>
+<circle cx="400" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="400" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Warehouse</text>
+<circle cx="640" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="640" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Fulfilment facility</text>
+<circle cx="880" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="880" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Facility</text>
+</g></svg>

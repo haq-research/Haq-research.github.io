@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="403" viewBox="0 0 860 403"><defs>
+<marker id="a0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92a3a7"/></marker>
+<marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#08695e"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/><g font-family="Helvetica Neue,Arial,sans-serif">
+<path d="M153 45H418" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M430 93C430 130.0 430 130.0 430 167" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M430 228C430 265.0 143 265.0 143 302" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M430 228C430 265.0 430 265.0 430 302" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M430 228C430 265.0 717 265.0 717 302" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<circle cx="143" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="143" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">AI agent</text>
+<circle cx="430" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="430" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Virtual knowledge graph</text>
+<circle cx="430" cy="180" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="430" y="211" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Semantic mappings</text>
+<circle cx="143" cy="315" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="143" y="346" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Relational database</text>
+<circle cx="430" cy="315" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="430" y="346" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Data warehouse</text>
+<circle cx="717" cy="315" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="717" y="346" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Enterprise API adapters</text>
+</g></svg>

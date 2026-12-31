@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="553" viewBox="0 0 1300 553"><defs>
+<marker id="a0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92a3a7"/></marker>
+<marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#08695e"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/><g font-family="Helvetica Neue,Arial,sans-serif">
+<path d="M650 93C650 132.5 162 132.5 162 172" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M650 93C650 132.5 488 132.5 488 172" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M650 93C650 132.5 812 132.5 812 172" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M650 93C650 132.5 1138 132.5 1138 172" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M162 233C162 272.5 87 272.5 87 312" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M162 233C162 272.5 271 272.5 271 312" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M488 233C488 272.5 433 272.5 433 312" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M488 233C488 272.5 596 272.5 596 312" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M488 233C488 342.5 488 342.5 488 452" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M812 233C812 272.5 758 272.5 758 312" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M812 233C812 272.5 921 272.5 921 312" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M812 233C812 342.5 812 342.5 812 452" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M1138 233C1138 272.5 1083 272.5 1083 312" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M1138 233C1138 272.5 1224 272.5 1224 312" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<circle cx="650" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="650" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Enterprise knowledge</text>
+<circle cx="162" cy="185" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="162" y="216" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Structured data</text>
+<circle cx="488" cy="185" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="488" y="216" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Unstructured data</text>
+<circle cx="812" cy="185" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="812" y="216" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Business logic</text>
+<circle cx="1138" cy="185" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="1138" y="216" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Human knowledge</text>
+<circle cx="87" cy="325" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="87" y="356" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Databases</text>
+<circle cx="271" cy="325" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="271" y="356" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Data</text>
+<text x="271" y="379" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">warehouse</text>
+<circle cx="433" cy="325" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="433" y="356" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">SharePoint</text>
+<circle cx="596" cy="325" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="596" y="356" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Veeva Vault</text>
+<circle cx="488" cy="465" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="488" y="496" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Policy documents</text>
+<circle cx="758" cy="325" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="758" y="356" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Application</text>
+<text x="758" y="379" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">APIs</text>
+<circle cx="921" cy="325" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="921" y="356" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Stored</text>
+<text x="921" y="379" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">procedures</text>
+<circle cx="812" cy="465" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="812" y="496" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Rule engines</text>
+<circle cx="1083" cy="325" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="1083" y="356" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Domain</text>
+<text x="1083" y="379" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">experts</text>
+<circle cx="1224" cy="325" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="1224" y="356" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Operational</text>
+<text x="1224" y="379" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">practices</text>
+</g></svg>

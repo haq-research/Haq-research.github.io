@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="441" viewBox="0 0 880 441"><defs>
+<marker id="a0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92a3a7"/></marker>
+<marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#08695e"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/><g font-family="Helvetica Neue,Arial,sans-serif">
+<path d="M147 247C147 293.5 440 293.5 440 340" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M440 247C440 293.5 440 293.5 440 340" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M733 247C733 293.5 440 293.5 440 340" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M147 93C147 139.5 147 139.5 147 186" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M440 93C440 139.5 440 139.5 440 186" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M733 93C733 139.5 733 139.5 733 186" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<text x="293.5" y="298.5" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">identifies</text>
+<text x="440.0" y="298.5" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">identifies</text>
+<text x="586.5" y="298.5" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">accounts for</text>
+<circle cx="147" cy="199" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="147" y="230" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">WH02</text>
+<circle cx="440" cy="199" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="440" y="230" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">ORG-205</text>
+<circle cx="733" cy="199" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="733" y="230" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">CC-2001</text>
+<circle cx="440" cy="353" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="440" y="384" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Bengaluru warehouse</text>
+<circle cx="147" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="147" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Warehouse DB</text>
+<circle cx="440" cy="45" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="440" y="76" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Logistics DB</text>
+<circle cx="733" cy="45" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="733" y="76" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Finance DB</text>
+</g></svg>

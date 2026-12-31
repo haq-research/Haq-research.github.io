@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="573" viewBox="0 0 1260 573"><defs>
+<marker id="a0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92a3a7"/></marker>
+<marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#08695e"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/><g font-family="Helvetica Neue,Arial,sans-serif">
+<path d="M115 45H408" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M430 45H723" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M735 93C735 172.5 682 172.5 682 252" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M735 93C735 172.5 420 172.5 420 252" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M735 93C735 172.5 136 172.5 136 252" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M682 313C682 392.5 682 392.5 682 472" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M420 313C420 392.5 420 392.5 420 472" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M136 313C136 392.5 136 392.5 136 472" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M945 313C945 392.5 682 392.5 682 472" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M945 313C945 392.5 945 392.5 945 472" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M1040 45H747" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M1050 93C1050 172.5 945 172.5 945 252" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M1050 93C1050 172.5 1155 172.5 1155 252" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M1060 45H1245V485H1167" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<text x="262.5" y="32" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">places</text>
+<text x="577.5" y="32" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">contains</text>
+<text x="708.5" y="177.5" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">references</text>
+<text x="577.5" y="177.5" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">sold by</text>
+<text x="435.5" y="177.5" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">shipped in</text>
+<text x="682.0" y="397.5" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">belongs to</text>
+<text x="420.0" y="397.5" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">governed by</text>
+<text x="136.0" y="397.5" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">dispatched from</text>
+<text x="813.5" y="397.5" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">applies to</text>
+<text x="945.0" y="397.5" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">documented in</text>
+<text x="892.5" y="32" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">references</text>
+<text x="997.5" y="177.5" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">evaluated against</text>
+<text x="1102.5" y="177.5" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">requires</text>
+<text x="1160" y="33" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">may result in</text>
+<circle cx="105" cy="45" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="105" y="76" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Customer</text>
+<circle cx="420" cy="45" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="420" y="76" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Order</text>
+<circle cx="735" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="735" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Order item</text>
+<circle cx="682" cy="265" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="682" y="296" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Product</text>
+<circle cx="420" cy="265" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="420" y="296" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Seller</text>
+<circle cx="136" cy="265" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="136" y="296" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Shipment</text>
+<circle cx="136" cy="485" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="136" y="516" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Warehouse</text>
+<circle cx="682" cy="485" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="682" y="516" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Product category</text>
+<circle cx="945" cy="265" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="945" y="296" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Return policy</text>
+<circle cx="945" cy="485" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="945" y="516" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Policy document</text>
+<circle cx="420" cy="485" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="420" y="516" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Seller agreement</text>
+<circle cx="1050" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="1050" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Return request</text>
+<circle cx="1155" cy="265" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="1155" y="296" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Supporting</text>
+<text x="1155" y="319" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">evidence</text>
+<circle cx="1155" cy="485" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="1155" y="516" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Refund</text>
+</g></svg>

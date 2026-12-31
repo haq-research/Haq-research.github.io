@@ -265,3 +265,42 @@ h1,
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+/* Keep related examples together, with extra room for three tables on desktop. */
+.post-content .example-tables {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: var(--content-gap) 0;
+}
+.example-tables > div { flex: 1 1 auto; min-width: 0; overflow-x: auto; }
+.post-content .example-tables h3 { margin: 0 0 12px; }
+.post-content .example-tables table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  font-size: 1rem;
+}
+.post-content .example-tables table th,
+.post-content .example-tables table:not(.highlighttable, .highlight table, .gist .highlight) td {
+  min-width: 0;
+  padding: 8px 4px;
+}
+@media (min-width: 701px) {
+  .post-content .example-tables:has(> :last-child:nth-child(2)) { flex-wrap: nowrap; }
+}
+@media (min-width: 960px) {
+  .example-tables:has(> :nth-child(3)) {
+    width: min(1000px, 94vw);
+    margin-inline: calc(50% - min(500px, 47vw));
+  }
+}
+@media (max-width: 959px) {
+  .example-tables:has(> :nth-child(3)) > div:last-child { flex-basis: 100%; }
+}
+@media (max-width: 700px) {
+  .example-tables > div { flex-basis: 100%; }
+}
+
+@media (max-width: 359px) {
+  .post-content .example-tables table { font-size: 0.875rem; }
+}

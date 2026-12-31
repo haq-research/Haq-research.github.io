@@ -1,0 +1,5 @@
+<div class="example-tables">
+  {{ range split .Inner "<!-- next-table -->" }}
+    <div>{{ $.Page.RenderString (dict "display" "block") . }}</div>
+  {{ end }}
+</div>

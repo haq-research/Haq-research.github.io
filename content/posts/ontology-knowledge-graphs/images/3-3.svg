@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="489" viewBox="0 0 1090 489"><defs>
+<marker id="a0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92a3a7"/></marker>
+<marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#08695e"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/><g font-family="Helvetica Neue,Arial,sans-serif">
+<path d="M545 93C545 151.5 109 151.5 109 210" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M545 93C545 151.5 327 151.5 327 210" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M545 93C545 151.5 545 151.5 545 210" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M545 93C545 151.5 763 151.5 763 210" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M545 93C545 151.5 981 151.5 981 210" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M109 271C109 329.5 109 329.5 109 388" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M327 271C327 329.5 327 329.5 327 388" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M545 271C545 329.5 545 329.5 545 388" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M763 271C763 329.5 763 329.5 763 388" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M981 271C981 329.5 981 329.5 981 388" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<text x="192.4050559999999" y="177.050816" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">reports to</text>
+<text x="368.7025279999999" y="177.050816" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">member of</text>
+<text x="545.0" y="177.050816" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">attends</text>
+<text x="721.2974720000001" y="177.050816" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">owns</text>
+<text x="897.5949440000002" y="177.050816" text-anchor="middle" fill="#53636a" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">receives</text>
+<circle cx="545" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="545" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Employee</text>
+<circle cx="109" cy="223" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="109" y="254" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Manager</text>
+<circle cx="327" cy="223" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="327" y="254" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Team</text>
+<circle cx="545" cy="223" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="545" y="254" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Meetings</text>
+<circle cx="763" cy="223" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="763" y="254" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Files</text>
+<circle cx="981" cy="223" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="981" y="254" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Emails</text>
+<circle cx="109" cy="401" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="109" y="432" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Directory</text>
+<circle cx="327" cy="401" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="327" y="432" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Collaboration</text>
+<circle cx="545" cy="401" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="545" y="432" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Calendar</text>
+<circle cx="763" cy="401" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="763" y="432" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Document services</text>
+<circle cx="981" cy="401" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="981" y="432" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Mail services</text>
+</g></svg>

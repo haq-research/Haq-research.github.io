@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="568" viewBox="0 0 1020 568"><defs>
+<marker id="a0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92a3a7"/></marker>
+<marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#08695e"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/><g font-family="Helvetica Neue,Arial,sans-serif">
+<path d="M170 93C170 135.0 425 135.0 425 177" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M425 116C425 146.5 425 146.5 425 177" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M680 116C680 146.5 425 146.5 425 177" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M425 238C425 280.0 255 280.0 255 322" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M425 238C425 280.0 595 280.0 595 322" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M255 383C255 425.0 425 425.0 425 467" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M595 383C595 425.0 425 425.0 425 467" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M435 480H838" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M850 469V190H438" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<text x="676" y="177" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">Decision and feedback</text>
+<circle cx="170" cy="45" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="170" y="76" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Supply chain data</text>
+<circle cx="425" cy="45" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="425" y="76" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Operational</text>
+<text x="425" y="99" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">constraints</text>
+<circle cx="680" cy="45" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="680" y="76" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Qualitative</text>
+<text x="680" y="99" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">information</text>
+<circle cx="425" cy="190" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="425" y="221" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Palantir Ontology</text>
+<circle cx="255" cy="335" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="255" y="366" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">NVIDIA Nemotron</text>
+<circle cx="595" cy="335" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="595" y="366" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">NVIDIA cuOpt</text>
+<circle cx="425" cy="480" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="425" y="511" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Decision support</text>
+<circle cx="850" cy="480" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="850" y="511" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Human expert</text>
+</g></svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="661" viewBox="0 0 1200 661"><defs>
+<marker id="a0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92a3a7"/></marker>
+<marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#08695e"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/><g font-family="Helvetica Neue,Arial,sans-serif">
+<path d="M310 45H588" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M600 93C600 128.5 100 128.5 100 164" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M600 93C600 128.5 600 128.5 600 164" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M600 93C600 128.5 1100 128.5 1100 164" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M100 225C100 392.5 100 392.5 100 560" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M600 225C600 260.5 300 260.5 300 296" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M600 225C600 260.5 500 260.5 500 296" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M600 225C600 260.5 700 260.5 700 296" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M600 225C600 260.5 900 260.5 900 296" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M1100 225C1100 392.5 1100 392.5 1100 560" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M300 357C300 458.5 300 458.5 300 560" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M500 357C500 458.5 500 458.5 500 560" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M700 380C700 404.0 860 404.0 860 428" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M700 380C700 470.0 700 470.0 700 560" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M860 489C860 524.5 860 524.5 860 560" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M900 298C900 261.5 1100 261.5 1100 225" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<circle cx="300" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="300" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Customer Application</text>
+<circle cx="600" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="600" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">API Gateway</text>
+<circle cx="100" cy="177" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="100" y="208" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">CRM</text>
+<circle cx="600" cy="177" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="600" y="208" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Order Management</text>
+<circle cx="1100" cy="177" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="1100" y="208" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Payments</text>
+<circle cx="300" cy="309" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="300" y="340" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Product Catalogue</text>
+<circle cx="500" cy="309" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="500" y="340" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Seller Management</text>
+<circle cx="700" cy="309" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="700" y="340" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Warehouse</text>
+<text x="700" y="363" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Management</text>
+<circle cx="860" cy="441" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="860" y="472" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Transportation</text>
+<circle cx="900" cy="309" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="900" y="340" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Returns</text>
+<text x="900" y="363" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Management</text>
+<circle cx="100" cy="573" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="100" y="604" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Customer DB</text>
+<circle cx="300" cy="573" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="300" y="604" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Product DB</text>
+<circle cx="500" cy="573" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="500" y="604" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Seller DB</text>
+<circle cx="700" cy="573" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="700" y="604" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Inventory DB</text>
+<circle cx="860" cy="573" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="860" y="604" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Logistics DB</text>
+<circle cx="1100" cy="573" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="1100" y="604" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Finance DB</text>
+</g></svg>

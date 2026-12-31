@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="393" viewBox="0 0 850 393"><defs>
+<marker id="a0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92a3a7"/></marker>
+<marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#08695e"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/><g font-family="Helvetica Neue,Arial,sans-serif">
+<path d="M142 93C142 127.5 425 127.5 425 162" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M425 93C425 127.5 425 127.5 425 162" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M708 93C708 127.5 425 127.5 425 162" stroke="#92a3a7" stroke-width="1.7" fill="none" marker-end="url(#a0)"/>
+<path d="M425 223C425 257.5 425 257.5 425 292" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M435 305H696" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<circle cx="142" cy="45" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="142" y="76" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">SQL database</text>
+<circle cx="425" cy="45" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="425" y="76" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Enterprise APIs</text>
+<circle cx="708" cy="45" r="6" fill="#243238" stroke="white" stroke-width="2"/>
+<text x="708" y="76" text-anchor="middle" fill="#243238" font-size="20" font-weight="600">Documents</text>
+<circle cx="425" cy="175" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="425" y="206" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Data integration</text>
+<circle cx="425" cy="305" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="425" y="336" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Knowledge graph</text>
+<circle cx="708" cy="305" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="708" y="336" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">AI agent</text>
+</g></svg>

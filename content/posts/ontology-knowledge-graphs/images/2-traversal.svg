@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="133" viewBox="0 0 900 133"><defs>
+<marker id="a0" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#92a3a7"/></marker>
+<marker id="a1" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7" fill="none" stroke="#08695e"/></marker>
+</defs><rect width="100%" height="100%" fill="white"/><g font-family="Helvetica Neue,Arial,sans-serif">
+<path d="M100 45H318" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M340 45H558" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<path d="M580 45H798" stroke="#08695e" stroke-width="2.4" fill="none" marker-end="url(#a1)"/>
+<text x="210.0" y="32" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">return of</text>
+<text x="450.0" y="32" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">shipped in</text>
+<text x="690.0" y="32" text-anchor="middle" fill="#08695e" font-size="17" font-style="italic" stroke="white" stroke-width="7" stroke-linejoin="round" paint-order="stroke">from</text>
+<circle cx="90" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="90" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Return R01</text>
+<circle cx="330" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="330" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">SSD item</text>
+<circle cx="570" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="570" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">SH04</text>
+<circle cx="810" cy="45" r="8" fill="#08695e" stroke="white" stroke-width="2"/>
+<text x="810" y="76" text-anchor="middle" fill="#08695e" font-size="20" font-weight="600">Bengaluru</text>
+</g></svg>
