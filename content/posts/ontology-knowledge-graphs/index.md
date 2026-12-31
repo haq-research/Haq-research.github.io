@@ -24,6 +24,8 @@ This is where I want to start the discussion about ontologies and knowledge grap
 
 Before looking at any architecture, let’s look at three small tables. The records and policies in this article are fictional.
 
+{{< example-tables >}}
+
 ### Customers
 
 | Customer ID | Name | Status |
@@ -31,6 +33,8 @@ Before looking at any architecture, let’s look at three small tables. The reco
 | C01 | Arjun | Active |
 | C02 | Rahul | Active |
 | C03 | John | Inactive |
+
+<!-- next-table -->
 
 ### Orders
 
@@ -40,12 +44,16 @@ Before looking at any architecture, let’s look at three small tables. The reco
 | O02 | ₹5,000 | Cancelled |
 | O03 | ₹8,000 | Delivered |
 
+<!-- next-table -->
+
 ### Payments
 
 | Payment ID | Order ID | Amount | Status |
 |---|---|---:|---|
 | P01 | O01 | ₹10,000 | Success |
 | P02 | O03 | ₹8,000 | Pending |
+
+{{< /example-tables >}}
 
 How much did you arrive at?
 
@@ -110,17 +118,23 @@ The following marketplace example has its own IDs and amounts. We’ll stay with
 
 ### The data behind one order
 
+{{< example-tables >}}
+
 | Customer ID | Name |
 |---|---|
 | C101 | Arjun |
 | C102 | Rahul |
 | C103 | John |
 
+<!-- next-table -->
+
 | Order ID | Order value |
 |---|---:|
 | O1001 | ₹50,000 |
 | O1002 | ₹12,000 |
 | O1003 | ₹25,000 |
+
+{{< /example-tables >}}
 
 Arjun placed **O1001** on 1 October 2026. Here are its five order lines, with the product names from the catalogue.
 
@@ -134,11 +148,15 @@ Arjun placed **O1001** on 1 October 2026. Here are its five order lines, with th
 
 The five lines add up to ₹50,000. The product ID identifies what was sold. The item ID identifies the line in this particular purchase. If another customer buys the same SSD, the product can be the same while the item and shipment differ.
 
+{{< example-tables >}}
+
 | Seller ID | Seller | Items in O1001 |
 |---|---|---|
 | S01 | TechNova Electronics | I01, I03 |
 | S02 | Digital Square | I02, I05 |
 | S03 | SmartKart | I04 |
+
+<!-- next-table -->
 
 | Warehouse ID | City | Shipments for O1001 |
 |---|---|---|
@@ -146,7 +164,11 @@ The five lines add up to ₹50,000. The product ID identifies what was sold. The
 | WH02 | Bengaluru | SH02, SH04 |
 | WH03 | Chennai | None |
 
+{{< /example-tables >}}
+
 The delivery partner directory includes DP01, Swift Express, and DP02, Rapid Logistics. A warehouse tells us where the package was dispatched. To identify the carrier we have to look up the shipment’s partner ID.
+
+{{< example-tables >}}
 
 ### Shipments
 
@@ -157,7 +179,7 @@ The delivery partner directory includes DP01, Swift Express, and DP02, Rapid Log
 | SH03 | O1001 | WH01 | Delayed |
 | SH04 | O1001 | WH02 | Delivered |
 
-Which product is delayed? We can’t answer that from the shipments table alone. All four rows have the same order number.
+<!-- next-table -->
 
 ### Shipment items
 
@@ -169,19 +191,29 @@ Which product is delayed? We can’t answer that from the shipments table alone.
 | SH03 | I04 |
 | SH04 | I05 |
 
+{{< /example-tables >}}
+
+Which product is delayed? We can’t answer that from the shipments table alone. All four rows have the same order number.
+
 SH03 contains the headphones. The SSD travelled in SH04. The keyboard came from the same seller and the same city, but in a different shipment. That’s why even a correct seller and warehouse match can still lead to the wrong delivery event.
 
 ### Returns and refunds
 
 The completed history of the SSD contains two more records.
 
+{{< example-tables >}}
+
 | Return ID | Item ID | Reason |
 |---|---|---|
 | R01 | I05 | Damaged product |
 
+<!-- next-table -->
+
 | Refund ID | Return ID | Amount | Status |
 |---|---|---:|---|
 | RF01 | R01 | ₹6,000 | Success |
+
+{{< /example-tables >}}
 
 We can use this history to trace a completed refund. Later, we’ll go back to the day Arjun first asked for a return. At that point the agent would not yet have the refund outcome.
 
