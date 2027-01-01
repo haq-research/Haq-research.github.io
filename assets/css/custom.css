@@ -100,10 +100,11 @@ h1,
   gap: 24px;
   margin: var(--content-gap) 0;
 }
-.example-tables > div { flex: 1 1 auto; min-width: 0; overflow-x: auto; }
+.example-tables > div { flex: 1 1 auto; min-width: min-content; }
 .post-content .example-tables h3 { margin: 0 0 12px; }
 .post-content .example-tables table {
   display: table;
+  overflow-wrap: anywhere;
   width: 100%;
   margin: 0;
   font-size: 1rem;
