@@ -146,3 +146,63 @@ h1,
 #discussion p { margin: .55rem 0 1rem; }
 #discussion .giscus { margin-top: 1.5rem; }
 #discussion small a { text-decoration: underline; }
+
+/* Reading progress replaces PaperMod's floating link on articles only. */
+.has-reading-progress #top-link, #reading-progress[hidden] { display: none; }
+#reading-progress {
+  --ring: #d71921;
+  position: fixed;
+  z-index: 10;
+  right: max(24px, env(safe-area-inset-right));
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  color: var(--primary);
+  background: var(--theme);
+  box-shadow: 0 3px 16px #0002;
+  font: 900 16px/1 'Doto', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+[data-theme="dark"] #reading-progress { --ring: #ff525a; background: var(--entry); }
+#reading-progress svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--ring);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.reading-track { stroke: var(--tertiary); }
+.reading-arc { transform: rotate(-90deg); transform-origin: center; }
+.reading-check, .complete .reading-percent { display: none; }
+.complete .reading-check { display: block; }
+.reading-details {
+  position: absolute;
+  right: 100%;
+  padding: 8px 14px;
+  border-radius: 12px;
+  white-space: nowrap;
+  background: inherit;
+  box-shadow: 0 3px 14px #0002;
+  font: 600 13px/1.4 'Nunito Sans', sans-serif;
+  opacity: 0;
+  visibility: hidden;
+}
+.reading-details strong { display: block; font-size: 15px; }
+.reading-details span { color: var(--secondary); }
+#reading-progress:is(:hover,:focus-visible) .reading-details { opacity: 1; visibility: visible; }
+#reading-progress:focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
+@media (max-width: 768px) {
+  #reading-progress { width: 44px; height: 44px; font-size: 14px; right: 12px; bottom: calc(14px + env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reading-arc { transition: stroke-dashoffset .15s ease-out; }
+  .reading-details { transition: opacity .15s ease; }
+}
+@media print { #reading-progress { display: none; } }
