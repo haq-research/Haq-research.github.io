@@ -7,7 +7,7 @@ draft: false
 title: "Your AI Agent Can Write SQL. But Does It Understand Your Business?"
 summary: "An order with five items, three sellers and four shipments shows how relationships, policies and business context change an AI agent’s answer."
 description: "An order with five items, three sellers and four shipments shows how relationships, policies and business context change an AI agent’s answer."
-tags: ["Ontology", "Knowledge graphs", "Text-to-SQL", "Supply chain", "AI agents"]
+tags: ["Ontology", "Knowledge Graphs", "Text-to-SQL", "Supply chain", "AI agents"]
 ---
 
 Ask an AI agent which warehouse dispatched an external SSD. Give it the right tables and it can follow the shipment back to Bengaluru.

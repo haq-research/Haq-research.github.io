@@ -1,8 +1,18 @@
-# Local only, never tracked
-ai_code/
-CLAUDE.md
-.DS_Store
+# Hugo build output and caches
+/public/
+/resources/_gen/
+/.hugo_build.lock
 
-comments/.dev.vars*
-comments/.wrangler/
-comments/.env*
+# Local tools and machine settings
+.DS_Store
+/.claude/settings.json
+/.claude/settings.local.json
+/ai_code/
+/CLAUDE.md
+
+# Local credentials and tooling
+.env*
+!.env.example
+.dev.vars*
+.wrangler/
+node_modules/
