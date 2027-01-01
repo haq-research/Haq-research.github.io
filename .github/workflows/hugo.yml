@@ -1,48 +1,61 @@
-name: Deploy Hugo site to Pages
+name: Validate and publish Hugo
 
 on:
+  pull_request:
+    branches: [main]
   push:
-    branches: ["main"]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  group: hugo-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
+    name: Validate Hugo site
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     env:
       HUGO_VERSION: 0.146.0
     steps:
-      - name: Install Hugo CLI
-        run: |
-          wget -O ${{ runner.temp }}/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb \
-          && sudo dpkg -i ${{ runner.temp }}/hugo.deb
-      
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           submodules: recursive
-      
-      - name: Setup Pages
-        id: pages
-        uses: actions/configure-pages@v4
-      
-      - name: Build with Hugo
-        run: hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
-      
-      - name: Upload artifact
+          persist-credentials: false
+      - name: Install Hugo
+        run: |
+          file="hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          url="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"
+          cd "$RUNNER_TEMP"
+          curl -fsSLO "$url/$file"
+          curl -fsSL "$url/hugo_${HUGO_VERSION}_checksums.txt" | grep -F "  $file" | sha256sum --check
+          sudo dpkg -i "$file"
+      - name: Build clean production output and detect duplicate paths
+        run: |
+          hugo --minify --printPathWarnings --destination "$RUNNER_TEMP/site" 2>&1 | tee "$RUNNER_TEMP/hugo.log"
+          if grep -i "duplicate target path" "$RUNNER_TEMP/hugo.log"; then exit 1; fi
+          hugo list all | python3 .github/scripts/check-posts.py "$RUNNER_TEMP/site"
+        shell: bash
+      - name: Check links, images, discussions and responsive layouts
+        run: |
+          npm install --prefix "$RUNNER_TEMP/tools" --ignore-scripts --no-audit --no-fund playwright-core@1.51.1
+          NODE_PATH="$RUNNER_TEMP/tools/node_modules" CHROME="$(command -v google-chrome)" node .github/scripts/check-site.cjs "$RUNNER_TEMP/site"
+      - name: Upload validated site
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: ${{ runner.temp }}/site
 
   deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
