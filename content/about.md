@@ -30,4 +30,4 @@ I am particularly interested in **context and memory management for enterprise A
 
 - [GitHub](https://github.com/haq-research)
 - [LinkedIn](https://linkedin.com/in/mohammadhaq01)
-- [Gmail](mohammadhaq01@gmail.com)
+- [Gmail](mailto:mohammadhaq01@gmail.com)
