@@ -41,6 +41,16 @@ async function check() {
         ids.set(id,file)
       }
       if (file !== 'index.html' && !file.startsWith('blogs/') && file !== 'posts/index.html') continue
+      if (file.startsWith('blogs/')) {
+        const result = await page.evaluate(() => {
+          const label = document.querySelector('.post-single .post-meta')?.textContent
+          const expected = label?.match(/\b(\d+)\s+min\b/)?.[1]
+          const actual = document.querySelector('script[data-minutes]')?.dataset.minutes
+          return { expected, actual }
+        })
+        if (result.expected && result.expected !== result.actual)
+          errors.add(file + ': reading progress time differs from article metadata')
+      }
       for (const width of [375, 1280]) {
         await page.setViewportSize({ width, height: 850 })
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth ||

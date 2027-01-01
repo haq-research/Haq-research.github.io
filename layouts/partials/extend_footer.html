@@ -1,5 +1,5 @@
-{{- if and .IsPage (eq .Section "posts") -}}
-<a id="reading-progress" href="#top" hidden data-minutes="{{ .ReadingTime }}" aria-label="Back to top">
+{{- if .IsPage -}}
+<a id="reading-progress" href="#top" hidden aria-label="Back to top">
   <svg viewBox="0 0 52 52" aria-hidden="true">
     <circle class="reading-track" cx="26" cy="26" r="24"/>
     <circle class="reading-arc" cx="26" cy="26" r="24" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
@@ -11,6 +11,4 @@
     <span>↑ Back to top</span>
   </span>
 </a>
-{{- $js := resources.Get "js/reading-progress.js" | fingerprint -}}
-<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
 {{- end -}}

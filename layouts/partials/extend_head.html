@@ -2,3 +2,9 @@
 {{- $css := . | resources.Fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 {{- end }}
+
+{{/* PaperMod caches the footer across pages. Keep per-article data here. */}}
+{{- if and .IsPage (eq .Section "posts") -}}
+{{- $js := resources.Get "js/reading-progress.js" | fingerprint -}}
+<script defer data-minutes="{{ .ReadingTime }}" src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{- end -}}
