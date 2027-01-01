@@ -5,8 +5,11 @@ theme: "PaperMod"
 
 # Default to dark mode
 params:
-  commentsApi: ""
-  turnstileSiteKey: ""
+  giscus:
+    repo: haq-research/Haq-research.github.io
+    repoId: R_kgDORgliyg
+    category: Announcements
+    categoryId: DIC_kwDORgliys4DO5cb
   defaultTheme: light
   disableThemeToggle: false
   ShowReadingTime: true

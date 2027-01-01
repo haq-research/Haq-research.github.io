@@ -1,0 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Doto:wght@900&display=swap");
+.gsc-comment-author a, .gsc-comment-author, .gsc-reply-author a, .gsc-reply-author {
+  font-family: 'Doto', sans-serif;
+  font-weight: 900;
+  font-size: 1.125rem;
+  letter-spacing: .025em;
+}
