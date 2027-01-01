@@ -10,7 +10,7 @@
   const arc = link.querySelector('.reading-arc')
   const label = link.querySelector('.reading-percent')
   const details = link.querySelector('strong')
-  const minutes = Number(link.dataset.minutes)
+  const minutes = Number(document.currentScript.dataset.minutes)
   let pending = false
   let previous = -1
 
